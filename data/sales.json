@@ -35,24 +35,6 @@
     "lng": -116.426272
   },
   {
-    "id": "es-5105397",
-    "source": "estatesales",
-    "title": "Innis Designer Estate Sale \u00e2\u0080\u0093 MCM, Fine Art & More",
-    "company": "Bates Estate Sales - Boise",
-    "address": "5997 mitchum ave, Meridian, ID 83646",
-    "street": "5997 mitchum ave",
-    "city": "Meridian",
-    "state": "ID",
-    "zip": "83646",
-    "dates": [
-      "2026-10-09",
-      "2026-10-10"
-    ],
-    "url": "https://www.estatesales.net/ID/Meridian/83646/5105397",
-    "lat": 43.659244,
-    "lng": -116.396741
-  },
-  {
     "id": "es-5125656",
     "source": "estatesales",
     "title": "Downsizing/ Moving Sale- Everything Must Go",
@@ -182,116 +164,93 @@
     "lng": -116.24385
   },
   {
-    "id": "esorg-2466628",
-    "source": "estatesales_org",
-    "title": "Eagle Estate Sale",
-    "company": "Idaho Estate Transition Solutions",
-    "address": ", ID",
-    "street": "",
-    "city": "",
+    "id": "es-5151420",
+    "source": "estatesales",
+    "title": "Garden City estate sale",
+    "company": "Estate Liquidators Of Idaho",
+    "address": "3760 N. Gramarcy Lane, Boise, ID 83703",
+    "street": "3760 N. Gramarcy Lane",
+    "city": "Boise",
     "state": "ID",
-    "zip": "",
+    "zip": "83703",
     "dates": [
-      "2026-10-09",
-      "2026-10-10"
+      "2026-11-12",
+      "2026-11-13"
     ],
-    "url": "https://www.estatesales.org/estate-sales/id/eagle/83616/eagle-estate-sale-2466628",
-    "lat": -2.4833826,
-    "lng": 117.8902853
+    "url": "https://www.estatesales.net/ID/Boise/83703/5151420",
+    "lat": 43.654554,
+    "lng": -116.267195
   },
   {
-    "id": "esorg-2466436",
-    "source": "estatesales_org",
-    "title": "Innis Estate Sale | Designer MCM, Art & Collectibles",
+    "id": "es-5154357",
+    "source": "estatesales",
+    "title": "**ENTIRE HOUSE MOVING SALE \u00e2\u0080\u0093 EVERYTHING $1 EACH!**",
+    "company": null,
+    "address": "9528 W. Mossywood Dr., Boise, ID 83709",
+    "street": "9528 W. Mossywood Dr.",
+    "city": "Boise",
+    "state": "ID",
+    "zip": "83709",
+    "dates": [
+      "2026-11-13",
+      "2026-11-14"
+    ],
+    "url": "https://www.estatesales.net/ID/Boise/83709/5154357",
+    "lat": 43.539667,
+    "lng": -116.30093
+  },
+  {
+    "id": "es-5156700",
+    "source": "estatesales",
+    "title": "Outside Garage/Estate Sale Brought the Estate Sale Home",
     "company": "Bates Estate Sales - Boise",
-    "address": ", ID",
-    "street": "",
-    "city": "",
+    "address": "5997 N Mitchum Ave, Meridian, ID 83646",
+    "street": "5997 N Mitchum Ave",
+    "city": "Meridian",
     "state": "ID",
-    "zip": "",
+    "zip": "83646",
     "dates": [
-      "2026-10-09",
-      "2026-10-10"
+      "2026-11-13"
     ],
-    "url": "https://www.estatesales.org/estate-sales/id/meridian/83646/innis-estate-sale-designer-mcm-2466436",
-    "lat": -2.4833826,
-    "lng": 117.8902853
+    "url": "https://www.estatesales.net/ID/Meridian/83646/5156700",
+    "lat": 43.659244,
+    "lng": -116.396741
   },
   {
-    "id": "esorg-2466683",
-    "source": "estatesales_org",
-    "title": "North Boise Estate Sale 50 Years Of Antiques & Vintage",
-    "company": "Treasure Valley Estate Sales",
-    "address": ", ID",
+    "id": "es-5157111",
+    "source": "estatesales",
+    "title": "Meridian estate sale",
+    "company": "Estate Liquidators Of Idaho",
+    "address": "Meridian, ID 83646",
     "street": "",
-    "city": "",
+    "city": "Meridian",
     "state": "ID",
-    "zip": "",
+    "zip": "83646",
     "dates": [
-      "2026-10-09",
-      "2026-10-10"
+      "2026-11-20",
+      "2026-11-21"
     ],
-    "url": "https://www.estatesales.org/estate-sales/id/boise/83702/north-boise-estate-sale-50-2466683",
-    "lat": -2.4833826,
-    "lng": 117.8902853
+    "url": "https://www.estatesales.net/ID/Meridian/83646/5157111",
+    "lat": 43.652122,
+    "lng": -116.426272
   },
   {
-    "id": "esorg-2466701",
-    "source": "estatesales_org",
-    "title": "BELLO ESTATE SALE",
-    "company": "On The Water Estate Sales",
-    "address": ", ID",
+    "id": "es-5157723",
+    "source": "estatesales",
+    "title": "Eagle Estate Sale \u00e2\u0080\u0093 Original Fine Art, Bronzes & Quality Furnishings",
+    "company": "Bates Estate Sales - Boise",
+    "address": "Eagle, ID 83616",
     "street": "",
-    "city": "",
+    "city": "Eagle",
     "state": "ID",
-    "zip": "",
+    "zip": "83616",
     "dates": [
-      "2026-10-10",
-      "2026-10-11"
+      "2026-11-20",
+      "2026-11-21"
     ],
-    "url": "https://www.estatesales.org/estate-sales/id/eagle/83616/bello-estate-sale-2466701",
-    "lat": -2.4833826,
-    "lng": 117.8902853
-  },
-  {
-    "id": "esorg-2466885",
-    "source": "estatesales_org",
-    "title": "\ud83d\udea8\ud83d\udea8 THIS MASSIVE ESTATE NEEDS A DOUBLE WEEKEND SALE! \ud83d\udea8\ud83d\udea8",
-    "company": "Ada Estate Liquidations",
-    "address": ", ID",
-    "street": "",
-    "city": "",
-    "state": "ID",
-    "zip": "",
-    "dates": [
-      "2026-10-08",
-      "2026-10-09",
-      "2026-10-10",
-      "2026-10-11"
-    ],
-    "url": "https://www.estatesales.org/estate-sales/id/emmett-/83617/this-massive-estate-needs-a-2466885",
-    "lat": -2.4833826,
-    "lng": 117.8902853
-  },
-  {
-    "id": "esorg-2466534",
-    "source": "estatesales_org",
-    "title": "Emmett! Tools, Vintage clothing, McDonalds Disney Collections",
-    "company": "Ada Estate Liquidations",
-    "address": ", ID",
-    "street": "",
-    "city": "",
-    "state": "ID",
-    "zip": "",
-    "dates": [
-      "2026-10-08",
-      "2026-10-09",
-      "2026-10-10",
-      "2026-10-11"
-    ],
-    "url": "https://www.estatesales.org/estate-sales/id/emmett/83617/emmett-tools-vintage-clothing-mcdonalds-2466534",
-    "lat": -2.4833826,
-    "lng": 117.8902853
+    "url": "https://www.estatesales.net/ID/Eagle/83616/5157723",
+    "lat": 43.760582,
+    "lng": -116.387926
   },
   {
     "id": "esorg-2468405",
@@ -535,5 +494,153 @@
     "url": "https://www.estatesales.org/estate-sales/id/meridian-/83642/the-one-youve-been-waiting-2471717",
     "lat": -2.4833826,
     "lng": 117.8902853
+  },
+  {
+    "id": "esorg-2473325",
+    "source": "estatesales_org",
+    "title": "Meridian Outdoor Garage/Estate Sale. We brought the estate home",
+    "company": "Bates Estate Sales - Boise",
+    "address": ", ID",
+    "street": "",
+    "city": "",
+    "state": "ID",
+    "zip": "",
+    "dates": [
+      "2026-11-13"
+    ],
+    "url": "https://www.estatesales.org/estate-sales/id/meridian/83646/meridian-outdoor-garageestate-sale-we-2473325",
+    "lat": -2.4833826,
+    "lng": 117.8902853
+  },
+  {
+    "id": "esorg-2473536",
+    "source": "estatesales_org",
+    "title": "Sale of the Season!!!",
+    "company": "Ada Estate Liquidations",
+    "address": ", ID",
+    "street": "",
+    "city": "",
+    "state": "ID",
+    "zip": "",
+    "dates": [
+      "2026-11-13",
+      "2026-11-14",
+      "2026-11-15"
+    ],
+    "url": "https://www.estatesales.org/estate-sales/id/meridian-/83642/sale-of-the-season-2473536",
+    "lat": -2.4833826,
+    "lng": 117.8902853
+  },
+  {
+    "id": "esorg-2473363",
+    "source": "estatesales_org",
+    "title": "Eagle Fine Art & Furnishings Estate Sale | Nov. 20\u201321",
+    "company": "Bates Estate Sales - Boise",
+    "address": ", ID",
+    "street": "",
+    "city": "",
+    "state": "ID",
+    "zip": "",
+    "dates": [
+      "2026-11-20",
+      "2026-11-21"
+    ],
+    "url": "https://www.estatesales.org/estate-sales/id/eagle/83616/eagle-fine-art-furnishings-estate-2473363",
+    "lat": -2.4833826,
+    "lng": 117.8902853
+  },
+  {
+    "id": "esorg-2472583",
+    "source": "estatesales_org",
+    "title": "A Little Fringe, A LOT of Farmhouse! | 4 Days of Incredible Finds...",
+    "company": "BEL Estate Sales",
+    "address": ", ID",
+    "street": "",
+    "city": "",
+    "state": "ID",
+    "zip": "",
+    "dates": [
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-05",
+      "2026-12-06"
+    ],
+    "url": "https://www.estatesales.org/estate-sales/id/kuna/83634/a-little-fringe-a-lot-2472583",
+    "lat": -2.4833826,
+    "lng": 117.8902853
+  },
+  {
+    "id": "esorg-2472896",
+    "source": "estatesales_org",
+    "title": "Holtville/Slapout Liquidation Estate Sale",
+    "company": "Alabama Estate Sales",
+    "address": ", ID",
+    "street": "",
+    "city": "",
+    "state": "ID",
+    "zip": "",
+    "dates": [
+      "2026-11-13",
+      "2026-11-14"
+    ],
+    "url": "https://www.estatesales.org/estate-sales/al/wetumpka/36092/holtvilleslapout-liquidation-estate-sale-2472896",
+    "lat": -2.4833826,
+    "lng": 117.8902853
+  },
+  {
+    "id": "gsalr-38995817",
+    "source": "gsalr",
+    "title": "It could be yours soon!",
+    "company": "",
+    "address": "190 E Front St, Boise, ID 83702",
+    "street": "190 E Front St",
+    "city": "Boise",
+    "state": "ID",
+    "zip": "83702",
+    "dates": [
+      "2026-11-14",
+      "2026-11-15"
+    ],
+    "url": "https://gsalr.com/it-could-be-yours-boise-id-38995817.html",
+    "lat": 43.61016762,
+    "lng": -116.19648387
+  },
+  {
+    "id": "gsalr-38993743",
+    "source": "gsalr",
+    "title": "A Garage Sale Hosted by Local Artists - Artist Studio Sale!",
+    "company": "",
+    "address": "1516 W Grove St, Boise, ID 83702",
+    "street": "1516 W Grove St",
+    "city": "Boise",
+    "state": "ID",
+    "zip": "83702",
+    "dates": [
+      "2026-11-27",
+      "2026-11-28"
+    ],
+    "url": "https://gsalr.com/a-garage-sale-hosted-boise-id-38993743.html",
+    "lat": 43.61962574,
+    "lng": -116.21277427
+  },
+  {
+    "id": "gsalr-38993947",
+    "source": "gsalr",
+    "title": "A Little Fringe, A LOT of Farmhouse! | 4 Days of Incredible Finds in Kuna",
+    "company": "",
+    "address": "Kuna, ID 83634",
+    "street": "",
+    "city": "Kuna",
+    "state": "ID",
+    "zip": "83634",
+    "dates": [
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-05",
+      "2026-12-06"
+    ],
+    "url": "https://gsalr.com/a-little-fringe-a-kuna-id-38993947.html",
+    "lat": 43.51487,
+    "lng": -116.33977
   }
 ]
