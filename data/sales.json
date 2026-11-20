@@ -1,23 +1,5 @@
 [
   {
-    "id": "es-5064363",
-    "source": "estatesales",
-    "title": "Maggie Mae  Estate Sale",
-    "company": null,
-    "address": "Boise, ID 83705",
-    "street": "",
-    "city": "Boise",
-    "state": "ID",
-    "zip": "83705",
-    "dates": [
-      "2026-10-17",
-      "2026-10-18"
-    ],
-    "url": "https://www.estatesales.net/ID/Boise/83705/5064363",
-    "lat": 43.560609,
-    "lng": -116.219837
-  },
-  {
     "id": "es-5102370",
     "source": "estatesales",
     "title": "Mid-Century, Vintage, Fine Art & Furnishings",
@@ -92,20 +74,21 @@
   {
     "id": "es-5138340",
     "source": "estatesales",
-    "title": "Nice Hillcrest View Dr 2-Day Estate Sale",
+    "title": "**Update** Nice Hillcrest View Dr 3-Day Estate Sale",
     "company": "Americana Estate Services",
-    "address": "Boise, ID 83705",
-    "street": "",
+    "address": "4604 W Hillcrest View Dr, Boise, ID 83705",
+    "street": "4604 W Hillcrest View Dr",
     "city": "Boise",
     "state": "ID",
     "zip": "83705",
     "dates": [
+      "2026-11-19",
       "2026-11-20",
       "2026-11-21"
     ],
     "url": "https://www.estatesales.net/ID/Boise/83705/5138340",
-    "lat": 43.560609,
-    "lng": -116.219837
+    "lat": 43.581205,
+    "lng": -116.238592
   },
   {
     "id": "es-5141889",
@@ -221,8 +204,8 @@
     "source": "estatesales",
     "title": "Meridian estate sale",
     "company": "Estate Liquidators Of Idaho",
-    "address": "Meridian, ID 83646",
-    "street": "",
+    "address": "6655 N. Moon Drummer Way, Meridian, ID 83646",
+    "street": "6655 N. Moon Drummer Way",
     "city": "Meridian",
     "state": "ID",
     "zip": "83646",
@@ -231,16 +214,16 @@
       "2026-11-21"
     ],
     "url": "https://www.estatesales.net/ID/Meridian/83646/5157111",
-    "lat": 43.652122,
-    "lng": -116.426272
+    "lat": 43.665022,
+    "lng": -116.441057
   },
   {
     "id": "es-5157723",
     "source": "estatesales",
     "title": "Eagle Estate Sale \u00e2\u0080\u0093 Original Fine Art, Bronzes & Quality Furnishings",
     "company": "Bates Estate Sales - Boise",
-    "address": "Eagle, ID 83616",
-    "street": "",
+    "address": "3497 W Parodin St, Eagle, ID 83616",
+    "street": "3497 W Parodin St",
     "city": "Eagle",
     "state": "ID",
     "zip": "83616",
@@ -249,65 +232,27 @@
       "2026-11-21"
     ],
     "url": "https://www.estatesales.net/ID/Eagle/83616/5157723",
-    "lat": 43.760582,
-    "lng": -116.387926
+    "lat": 43.700217,
+    "lng": -116.397333
   },
   {
-    "id": "esorg-2468405",
-    "source": "estatesales_org",
-    "title": "PATTON ESTATE SALE",
-    "company": "On The Water Estate Sales",
-    "address": ", ID",
+    "id": "es-5159835",
+    "source": "estatesales",
+    "title": "Commercial Warehouse & Business Liquidation Estate Sale",
+    "company": null,
+    "address": "Boise, ID 83705",
     "street": "",
-    "city": "",
+    "city": "Boise",
     "state": "ID",
-    "zip": "",
+    "zip": "83705",
     "dates": [
-      "2026-10-17",
-      "2026-10-18"
+      "2026-11-27",
+      "2026-11-28",
+      "2026-11-29"
     ],
-    "url": "https://www.estatesales.org/estate-sales/id/boise/83702/patton-estate-sale-2468405",
-    "lat": -2.4833826,
-    "lng": 117.8902853
-  },
-  {
-    "id": "esorg-2468427",
-    "source": "estatesales_org",
-    "title": "Massive Sale - This is the Second Weekend!!!",
-    "company": "Ada Estate Liquidations",
-    "address": ", ID",
-    "street": "",
-    "city": "",
-    "state": "ID",
-    "zip": "",
-    "dates": [
-      "2026-10-15",
-      "2026-10-16",
-      "2026-10-17",
-      "2026-10-18"
-    ],
-    "url": "https://www.estatesales.org/estate-sales/id/emmett/83617/massive-sale-this-is-the-2468427",
-    "lat": -2.4833826,
-    "lng": 117.8902853
-  },
-  {
-    "id": "esorg-2466559",
-    "source": "estatesales_org",
-    "title": "GRAND ESTATE SALE AT THE FOUNDERS CLUB",
-    "company": "Antiques & Chatchkes L.L.C.",
-    "address": ", ID",
-    "street": "",
-    "city": "",
-    "state": "ID",
-    "zip": "",
-    "dates": [
-      "2026-10-16",
-      "2026-10-17",
-      "2026-10-18"
-    ],
-    "url": "https://www.estatesales.org/estate-sales/fl/sarasota-/34240/grand-estate-sale-at-the-2466559",
-    "lat": -2.4833826,
-    "lng": 117.8902853
+    "url": "https://www.estatesales.net/ID/Boise/83705/5159835",
+    "lat": 43.560609,
+    "lng": -116.219837
   },
   {
     "id": "esorg-2469274",
@@ -584,6 +529,119 @@
       "2026-11-14"
     ],
     "url": "https://www.estatesales.org/estate-sales/al/wetumpka/36092/holtvilleslapout-liquidation-estate-sale-2472896",
+    "lat": -2.4833826,
+    "lng": 117.8902853
+  },
+  {
+    "id": "esorg-2474604",
+    "source": "estatesales_org",
+    "title": "Ballance Living Estate Sale",
+    "company": "On The Water Estate Sales",
+    "address": ", ID",
+    "street": "",
+    "city": "",
+    "state": "ID",
+    "zip": "",
+    "dates": [
+      "2026-11-21",
+      "2026-11-22"
+    ],
+    "url": "https://www.estatesales.org/estate-sales/id/boise/83704/ballance-living-estate-sale-2474604",
+    "lat": -2.4833826,
+    "lng": 117.8902853
+  },
+  {
+    "id": "esorg-2474674",
+    "source": "estatesales_org",
+    "title": "EMMETT'S 3-DAY TREASURE HUNT \u2014 NEW INVENTORY, BIG FINDS & AMAZING...",
+    "company": "Ada Estate Liquidations",
+    "address": ", ID",
+    "street": "",
+    "city": "",
+    "state": "ID",
+    "zip": "",
+    "dates": [
+      "2026-11-20",
+      "2026-11-21",
+      "2026-11-22"
+    ],
+    "url": "https://www.estatesales.org/estate-sales/id/emmett/83617/emmetts-3day-treasure-hunt-new-2474674",
+    "lat": -2.4833826,
+    "lng": 117.8902853
+  },
+  {
+    "id": "esorg-2474496",
+    "source": "estatesales_org",
+    "title": "Emmett Estate Sale",
+    "company": "Ada Estate Liquidations",
+    "address": ", ID",
+    "street": "",
+    "city": "",
+    "state": "ID",
+    "zip": "",
+    "dates": [
+      "2026-11-20",
+      "2026-11-21",
+      "2026-11-22"
+    ],
+    "url": "https://www.estatesales.org/estate-sales/id/emmett/83617/emmett-estate-sale-2474496",
+    "lat": -2.4833826,
+    "lng": 117.8902853
+  },
+  {
+    "id": "esorg-2474340",
+    "source": "estatesales_org",
+    "title": "BLONDIES ESTATE SALE / VINTAGE CHRISTMAS / CENTRAL NORMAN / FRI NOV...",
+    "company": "Blondies Estate Sales",
+    "address": ", ID",
+    "street": "",
+    "city": "",
+    "state": "ID",
+    "zip": "",
+    "dates": [
+      "2026-11-20",
+      "2026-11-21",
+      "2026-11-22"
+    ],
+    "url": "https://www.estatesales.org/estate-sales/ok/norman/73069/blondies-estate-sale-vintage-christmas-2474340",
+    "lat": -2.4833826,
+    "lng": 117.8902853
+  },
+  {
+    "id": "esorg-2474336",
+    "source": "estatesales_org",
+    "title": "BLONDIES ESTATE SALE / CLOCKS FOR DAYS / WEST NORMAN / FRI NOV 20,...",
+    "company": "Blondies Estate Sales",
+    "address": ", ID",
+    "street": "",
+    "city": "",
+    "state": "ID",
+    "zip": "",
+    "dates": [
+      "2026-11-20",
+      "2026-11-21",
+      "2026-11-22"
+    ],
+    "url": "https://www.estatesales.org/estate-sales/ok/norman/73072/blondies-estate-sale-clocks-for-2474336",
+    "lat": -2.4833826,
+    "lng": 117.8902853
+  },
+  {
+    "id": "esorg-2473561",
+    "source": "estatesales_org",
+    "title": "\u272825% OFF FRIDAY!! / THE ART OF ELEGANT LIVING \u2728 A PRESTON HOLLOW...",
+    "company": "DALLAS ESTATE SELLERS",
+    "address": ", ID",
+    "street": "",
+    "city": "",
+    "state": "ID",
+    "zip": "",
+    "dates": [
+      "2026-11-19",
+      "2026-11-20",
+      "2026-11-21"
+    ],
+    "url": "https://www.estatesales.org/estate-sales/tx/dallas/75229/25-off-friday-the-art-2473561",
     "lat": -2.4833826,
     "lng": 117.8902853
   },
