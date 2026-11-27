@@ -1,22 +1,5 @@
 [
   {
-    "id": "es-5102370",
-    "source": "estatesales",
-    "title": "Mid-Century, Vintage, Fine Art & Furnishings",
-    "company": "Bates Estate Sales - Boise",
-    "address": "Meridian, ID 83646",
-    "street": "",
-    "city": "Meridian",
-    "state": "ID",
-    "zip": "83646",
-    "dates": [
-      "2026-10-22"
-    ],
-    "url": "https://www.estatesales.net/ID/Meridian/83646/5102370",
-    "lat": 43.652122,
-    "lng": -116.426272
-  },
-  {
     "id": "es-5125656",
     "source": "estatesales",
     "title": "Downsizing/ Moving Sale- Everything Must Go",
@@ -52,24 +35,6 @@
     "url": "https://www.estatesales.net/ID/Meridian/83646/5127534",
     "lat": 43.622575,
     "lng": -116.367296
-  },
-  {
-    "id": "es-5130009",
-    "source": "estatesales",
-    "title": "Boise estate sale",
-    "company": "Estate Liquidators Of Idaho",
-    "address": "507 W. Howe Street, Boise, ID 83706",
-    "street": "507 W. Howe Street",
-    "city": "Boise",
-    "state": "ID",
-    "zip": "83706",
-    "dates": [
-      "2026-10-23",
-      "2026-10-24"
-    ],
-    "url": "https://www.estatesales.net/ID/Boise/83706/5130009",
-    "lat": 43.593143,
-    "lng": -116.187798
   },
   {
     "id": "es-5138340",
@@ -240,8 +205,8 @@
     "source": "estatesales",
     "title": "Commercial Warehouse & Business Liquidation Estate Sale",
     "company": null,
-    "address": "Boise, ID 83705",
-    "street": "",
+    "address": "1647 S Federal Way, Boise, ID 83705",
+    "street": "1647 S Federal Way",
     "city": "Boise",
     "state": "ID",
     "zip": "83705",
@@ -251,64 +216,8 @@
       "2026-11-29"
     ],
     "url": "https://www.estatesales.net/ID/Boise/83705/5159835",
-    "lat": 43.560609,
-    "lng": -116.219837
-  },
-  {
-    "id": "esorg-2469274",
-    "source": "estatesales_org",
-    "title": "A Little Whimsy, A Lot of Vintage! | BEL Estate Sales \u2013 Boise",
-    "company": "BEL Estate Sales",
-    "address": ", ID",
-    "street": "",
-    "city": "",
-    "state": "ID",
-    "zip": "",
-    "dates": [
-      "2026-10-23",
-      "2026-10-24"
-    ],
-    "url": "https://www.estatesales.org/estate-sales/id/boise/83709/a-little-whimsy-a-lot-2469274",
-    "lat": -2.4833826,
-    "lng": 117.8902853
-  },
-  {
-    "id": "esorg-2469784",
-    "source": "estatesales_org",
-    "title": "The Eagles Nest",
-    "company": "Ada Estate Liquidations",
-    "address": ", ID",
-    "street": "",
-    "city": "",
-    "state": "ID",
-    "zip": "",
-    "dates": [
-      "2026-10-23",
-      "2026-10-24",
-      "2026-10-25"
-    ],
-    "url": "https://www.estatesales.org/estate-sales/id/eagle-/83616/the-eagles-nest-2469784",
-    "lat": -2.4833826,
-    "lng": 117.8902853
-  },
-  {
-    "id": "esorg-2469320",
-    "source": "estatesales_org",
-    "title": "The Nest in Eagle",
-    "company": "Ada Estate Liquidations",
-    "address": ", ID",
-    "street": "",
-    "city": "",
-    "state": "ID",
-    "zip": "",
-    "dates": [
-      "2026-10-23",
-      "2026-10-24",
-      "2026-10-25"
-    ],
-    "url": "https://www.estatesales.org/estate-sales/id/eagle-/83616/the-nest-in-eagle-2469320",
-    "lat": -2.4833826,
-    "lng": 117.8902853
+    "lat": 43.58895,
+    "lng": -116.202456
   },
   {
     "id": "esorg-2469896",
@@ -642,6 +551,23 @@
       "2026-11-21"
     ],
     "url": "https://www.estatesales.org/estate-sales/tx/dallas/75229/25-off-friday-the-art-2473561",
+    "lat": -2.4833826,
+    "lng": 117.8902853
+  },
+  {
+    "id": "esorg-2473651",
+    "source": "estatesales_org",
+    "title": "LIVE AUTCTIONS! Exquisite Fine Jewelry, Silk, Mid Century Modern...",
+    "company": "DGW Auctioneers",
+    "address": ", ID",
+    "street": "",
+    "city": "",
+    "state": "ID",
+    "zip": "",
+    "dates": [
+      "2026-11-28"
+    ],
+    "url": "https://www.estatesales.org/estate-sales/ca/sunnyvale/94086/live-autctions-exquisite-fine-jewelry-2473651",
     "lat": -2.4833826,
     "lng": 117.8902853
   },
